@@ -17,14 +17,17 @@ L'objectif de ce projet est de visualiser les performances d'un joueur sur le je
     - Identifier les zones à travailler
     - Adapter les positions des joueurs
     - Adapter les stratégies d'équipe
+  
 Ces tâches permettront de fournir une analyse détaillée du niveau de jeu du/des joueur(s) dans le but d'améliorer ses/leurs performances.
 
 ## Sources de données 
-Nous utiliserons exclusivement les données des parties du membre Titouan KNOCKAERT. Ces parties peuvent être récupérées sous la forme de fichiers *Demo File* `.demo` et fournissent l'ensemble des informations sur une partie, détaillées pour chaque round. Nous utiliserons un parser pour récolter les données utiles à la visualisation, qui produira un fichier `.csv` à partir de la *Demo File*. *Aucun imprévu de prévu ! Nous avons déjà nos données* :+1:
+Nous utiliserons exclusivement les données des parties réalisées par le membre Titouan KNOCKAERT. Ces parties peuvent être récupérées sous la forme de fichiers *Demo File* `.demo` et fournissent l'ensemble des informations sur une partie, détaillées pour chaque round. Nous utiliserons un parser pour récolter les données utiles à la visualisation, qui produira un fichier `.csv` à partir de la *Demo File*. Aucun imprévu de prévu :+1:, mais dans le pire des cas, nous utiliserons les données mises à disposition par les APIs de [csgostats.gg](https://csgostats.gg/) ou [scope.gg](https://scope.gg/).
 
 ## Travaux liés
-- [csgostats.gg](https://csgostats.gg/) : qu'est ce que c'est, en quoi c'est intéressant, en quoi ça peut être amélioré
-- [scope.gg](https://scope.gg/) : qu'est ce que c'est, en quoi c'est intéressant, en quoi ça peut être amélioré
+- [csgostats.gg](https://csgostats.gg/) : Site qui répertorie des statistiques liés aux joueurs de CSGO (via les profils) ainsi qu'à l'ensemble des parties jouées. Le site est intéressant de part sa globalité et la quantité de statistiques avancés que l'on peut retrouver. Cependant, il manque de visualisation (trop de chiffres) et de comparaisons avec les autres joueurs.
+- [scope.gg](https://scope.gg/) : Site qui permet l'analyse de parties, avec un focus sur l'amélioration des performances en fonction des . Le site est intéressant de part sa globalité et la quantité de statistiques avancés que l'on peut retrouver. Cependant, il manque de visualisation (trop de chiffres) et de comparaisons avec les autres joueurs.
+
+
 - [Valuing Player Actions in CSGO](https://arxiv.org/pdf/2011.01324.pdf) : qu'est ce que c'est, en quoi c'est intéressant, en quoi ça peut être amélioré
 
 ## Organisation
