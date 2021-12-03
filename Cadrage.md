@@ -32,6 +32,6 @@ Nous utiliserons exclusivement les données des parties du membre Titouan KNOCKA
     - Yuri : design, développement D3
     - Gaspard GOUPY : suivi, documentation
 
-## Scan des esquisses finales
+## Esquisses
 ![Esquisse 1](https://github.com/ggoupy/csgo-dataviz/blob/main/data/sketch/esquisse1.jpg)
 ![Esquisse 2](https://github.com/ggoupy/csgo-dataviz/blob/main/data/sketch/esquisse2.jpg)
