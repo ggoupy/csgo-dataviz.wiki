@@ -1,5 +1,5 @@
 ## Problème abordé
-L'objectif de ce projet est de visualiser les performances d'un joueur sur le jeu en ligne Counter-Strike : Global Offensive. De nombreux outils sont déjà à disposition pour répondre à ce besoin. Cependant, la majorité ne propose pas (ou peu) de comparaisons entre les différents joueurs de la partie et ne permettent pas d'analyser les performances par round. Ainsi, ce projet a pour but particulier de répondre à ces deux nécessités : des analyses plus détaillées sur l'ensemble d'une partie et des comparaisons entre les joueurs. Il apportera des outils, pouvant être utiles pour des joueurs occasionnels comme des équipes professionnelles, permettant de répondre aux questions suivantes : 
+L'objectif de ce projet est de visualiser les performances d'un joueur sur le jeu en ligne Counter-Strike : Global Offensive. De nombreux outils sont déjà à disposition pour répondre à ce besoin. Cependant, la majorité ne propose pas (ou peu) de comparaisons entre les différents joueurs de la partie et ne permettent pas d'analyser les performances par round. Ainsi, ce projet a pour but particulier de répondre à ces deux nécessités : des analyses plus détaillées sur l'ensemble d'une partie et des comparaisons entre les joueurs. Il apportera des outils, pouvant être utiles pour des joueurs occasionnels comme pour des équipes professionnelles, permettant de notamment répondre aux questions suivantes : 
 - *Comment améliorer mon niveau de jeu ?*
 - *Quelle équipe me convient le mieux ?*
 - *Quel est mon poste le plus adapté ?*
@@ -18,10 +18,10 @@ L'objectif de ce projet est de visualiser les performances d'un joueur sur le je
     - Adapter les positions des joueurs
     - Adapter les stratégies d'équipe
   
-Ces tâches permettront de fournir une analyse détaillée du niveau de jeu du/des joueur(s) dans le but d'améliorer ses/leurs performances.
+Ces tâches permettront de fournir les analyses nécessaires permettant de répondre aux besoins du projet : améliorer les performances en jeu, comparer son niveau de jeu par rapport aux autres joueurs, identifier les points à travailler tout au long de la partie.
 
 ## Sources de données 
-Nous utiliserons exclusivement les données des parties réalisées par le membre Titouan KNOCKAERT. Ces parties peuvent être récupérées sous la forme de fichiers *Demo File* `.demo` et fournissent l'ensemble des informations sur une partie, détaillées pour chaque round. Nous utiliserons un parser pour récolter les données utiles à la visualisation, qui produira un fichier `.csv` à partir de la *Demo File*. Aucun imprévu de prévu :+1:, mais dans le pire des cas, nous utiliserons les données mises à disposition par les APIs de [csgostats.gg](https://csgostats.gg/) ou [scope.gg](https://scope.gg/).
+Nous utiliserons exclusivement les données des parties réalisées par le membre *Titouan KNOCKAERT*. Ces parties peuvent être récupérées sous la forme de fichiers *Demo File* `.demo` et fournissent l'ensemble des informations sur une partie, détaillées pour chaque round. Nous utiliserons un parser pour récolter les données utiles à la visualisation, qui produira un fichier `.csv` à partir de la *Demo File*. Il faut tout de même noter que cette source de donnée est limitée par la masse totale de données que l'on peut obtenir (en peu de temps), permettant des généralisations... à moins que Titouan fasse un marathon sur le jeu. Néanmoins, l'objectif du projet est d'analyser une partie dans les détails, nous ne devrions donc pas nécessiter d'un grand nombre de parties. Aucun imprévu de prévu :+1:, mais dans le pire des cas, nous utiliserons les données mises à disposition par les APIs de [csgostats.gg](https://csgostats.gg/) ou [scope.gg](https://scope.gg/).
 
 ## Travaux liés
 - [csgostats.gg](https://csgostats.gg/) : Site qui répertorie des statistiques liés aux joueurs de CSGO (via les profils) ainsi qu'à l'ensemble des parties jouées. Le site est intéressant de part sa globalité et la quantité de statistiques avancés que l'on peut retrouver. Cependant, il manque de comparaisons avec les autres joueurs.
@@ -31,13 +31,13 @@ Nous utiliserons exclusivement les données des parties réalisées par le membr
 qu'est ce que c'est, en quoi c'est intéressant, en quoi ça peut être amélioré
 
 ## Organisation
-- Moyens de communications : groupe discord, issues GitHub
+- Moyens de communication : groupe discord, issues GitHub
 - Sessions de travail : brunch avec les collègues tous les dimanches morning au Kafé Berlin
 - Rôles : 
-    - Titouan KNOCKAERT : récolte et pré-traitement des données
-    - Jianxiao ZHANG : data mining, développement D3
-    - Yuri GARDINAZZI : design, développement D3
-    - Gaspard GOUPY : suivi, documentation
+    - *Titouan KNOCKAERT* : récolte et pré-traitement des données
+    - *Jianxiao ZHANG* : data mining, développement D3
+    - *Yuri GARDINAZZI* : design, développement D3
+    - *Gaspard GOUPY* : suivi, documentation
 
 ## Esquisses
 ![Esquisse 1](https://github.com/ggoupy/csgo-dataviz/blob/main/data/sketch/esquisse1.jpg)
