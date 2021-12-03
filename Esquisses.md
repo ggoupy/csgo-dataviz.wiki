@@ -1,1 +1,1 @@
-TODO
+![Esquisse 1](https://github.com/ggoupy/csgo-dataviz/blob/main/data/sketch/esquisse1.jpg)
