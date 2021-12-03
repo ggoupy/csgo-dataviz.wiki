@@ -16,9 +16,7 @@ L'objectif de ce projet est de visualiser les performances d'un joueur sur le je
     - Adapter les positions des joueurs
 
 ## Sources de données 
-Nous utiliserons exclusivement les données des parties du membre Titouan KNOCKAERT. Ces parties peuvent être récupérées sous la forme de fichiers *Demo File* `.demo` et fournissent l'ensemble des informations sur une partie, détaillées pour chaque round.  
-Nous utiliserons un parser pour récolter les données utiles à la visualisation, qui produira un fichier `.csv` à partir de la *Demo File*.  
-No stress, aucun imprévu de prévu ! Nous avons déjà nos données =)
+Nous utiliserons exclusivement les données des parties du membre Titouan KNOCKAERT. Ces parties peuvent être récupérées sous la forme de fichiers *Demo File* `.demo` et fournissent l'ensemble des informations sur une partie, détaillées pour chaque round. Nous utiliserons un parser pour récolter les données utiles à la visualisation, qui produira un fichier `.csv` à partir de la *Demo File*. *Aucun imprévu de prévu ! Nous avons déjà nos données* :+1:
 
 ## Travaux liés
 - [csgostats.gg](https://csgostats.gg/) : qu'est ce que c'est, en quoi c'est intéressant, en quoi ça peut être amélioré
@@ -26,8 +24,8 @@ No stress, aucun imprévu de prévu ! Nous avons déjà nos données =)
 - [Valuing Player Actions in CSGO](https://arxiv.org/pdf/2011.01324.pdf) : qu'est ce que c'est, en quoi c'est intéressant, en quoi ça peut être amélioré
 
 ## Organisation
-- Moyens de communications : Groupe discord, Issues GitHub
-- Sessions de travail : Brunch avec les collègues tous les dimanches morning au Kafé Berlin
+- Moyens de communications : groupe discord, issues GitHub
+- Sessions de travail : brunch avec les collègues tous les dimanches morning au Kafé Berlin
 - Rôles : 
     - Titouan KNOCKAERT : récolte et pré-traitement des données
     - ZHANG Jianxiao : data mining, développement D3
