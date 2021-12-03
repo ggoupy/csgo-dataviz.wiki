@@ -1,5 +1,5 @@
 ## Problème abordé
-L'objectif de ce projet est de visualiser les performances d'un joueur sur le jeu en ligne Counter-Strike : Global Offensive. De nombreux outils sont déjà à disposition pour résoudre ce problème. Cependant, ceux-ci ne proposent pas (ou peu) de comparaisons entre les joueurs de la partie et ne permettent pas d'analyser les performances par round. Ce projet a pour but particulier de répondre à ces deux besoins : des analyses plus détaillées tout au long de la partie et des comparaisons entre les joueurs. Il apporte des outils, pouvant être utiles pour des particuliers comme des équipes, permettant de répondre notamment aux question suivantes : 
+L'objectif de ce projet est de visualiser les performances d'un joueur sur le jeu en ligne Counter-Strike : Global Offensive. De nombreux outils sont déjà à disposition pour résoudre ce problème. Cependant, ceux-ci ne proposent pas (ou peu) de comparaisons entre les joueurs de la partie et ne permettent pas d'analyser les performances par round. Ce projet a pour but particulier de répondre à ces deux besoins : des analyses plus détaillées tout au long de la partie et des comparaisons entre les joueurs. Il apportera des outils, pouvant être utiles pour des particuliers comme des équipes professionnelles, permettant de répondre notamment aux question suivantes : 
 - Comment améliorer le niveau de jeu du joueur ?
 - Quelle équipe lui convient le mieux ?
 - Quel est son poste le plus adapté ?
@@ -7,16 +7,18 @@ L'objectif de ce projet est de visualiser les performances d'un joueur sur le je
 - Dans quelles situation est-il le plus performant ?
 
 ## Public visé 
-- Joueur 
-- Equipe / Manager
-
-## Tâches
-3 taches
+- Joueur : 
+    - Comparer ses performances par rapport aux autres joueurs de la partie
+    - Identifier son poste le plus adapté en fonction de l'équipe
+    - Identifier ses armes les plus efficaces
+- Équipe :
+    - Identifier les zones à travailler
+    - Adapter les positions des joueurs
 
 ## Sources de données 
-- Demo file des matchs joués + parser personnel 
-- Pas de fusion (utilisation de nos données exclusivement)
-- Pas d'imprévus, on a déjà nos données
+Nous utiliserons exclusivement les données des parties du membre Titouan KNOCKAERT. Ces parties peuvent être récupérées sous la forme de fichiers *Demo File* `.demo` et fournissent l'ensemble des informations sur une partie, détaillées pour chaque round.  
+Nous utiliserons un parser pour récolter les données utiles à la visualisation, qui produira un fichier `.csv` à partir de la *Demo File*.  
+No stress, aucun imprévu de prévu ! Nous avons déjà nos données =)
 
 ## Travaux liés
 - [csgostats.gg](https://csgostats.gg/) : qu'est ce que c'est, en quoi c'est intéressant, en quoi ça peut être amélioré
