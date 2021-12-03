@@ -1,19 +1,23 @@
 ## Problème abordé
-L'objectif de ce projet est de visualiser les performances d'un joueur sur le jeu en ligne Counter-Strike : Global Offensive. De nombreux outils sont déjà à disposition pour résoudre ce problème. Cependant, ceux-ci ne proposent pas (ou peu) de comparaisons entre les joueurs de la partie et ne permettent pas d'analyser les performances par round. Ce projet a pour but particulier de répondre à ces deux besoins : des analyses plus détaillées tout au long de la partie et des comparaisons entre les joueurs. Il apportera des outils, pouvant être utiles pour des particuliers comme des équipes professionnelles, permettant de répondre notamment aux question suivantes : 
-- Comment améliorer le niveau de jeu du joueur ?
-- Quelle équipe lui convient le mieux ?
-- Quel est son poste le plus adapté ?
-- Quelles sont ses armes les plus efficaces ? 
-- Dans quelles situation est-il le plus performant ?
+L'objectif de ce projet est de visualiser les performances d'un joueur sur le jeu en ligne Counter-Strike : Global Offensive. De nombreux outils sont déjà à disposition pour répondre à ce besoin. Cependant, ceux-ci ne proposent pas (ou peu) de comparaisons entre les différents joueurs de la partie et ne permettent pas d'analyser les performances par round. Ainsi, ce projet a pour but particulier de répondre à ces deux nécessités : des analyses plus détaillées sur l'ensemble d'une partie et des comparaisons entre les joueurs. Il apportera des outils, pouvant être utiles pour des joueurs occasionnels comme des équipes professionnelles, permettant de répondre aux questions suivantes : 
+- *Comment améliorer mon niveau de jeu ?*
+- *Quelle équipe me convient le mieux ?*
+- *Quel est mon poste le plus adapté ?*
+- *Quelles sont les armes avec lesquelles je suis le plus efficace ?*
+- *Dans quelles situations suis-je le plus performant ?*
 
 ## Public visé 
-- Joueur : 
+- **Joueur :** 
+    - Déterminer les points faibles et les points forts du joueur
     - Comparer ses performances par rapport aux autres joueurs de la partie
     - Identifier son poste le plus adapté en fonction de l'équipe
     - Identifier ses armes les plus efficaces
-- Équipe :
+- **Équipe :**
+    - Déterminer les points faibles et les points forts de l'équipe
     - Identifier les zones à travailler
     - Adapter les positions des joueurs
+    - Adapter les stratégies d'équipe
+Ces tâches permettront de fournir une analyse détaillée du niveau de jeu du/des joueur(s) dans le but d'améliorer ses/leurs performances.
 
 ## Sources de données 
 Nous utiliserons exclusivement les données des parties du membre Titouan KNOCKAERT. Ces parties peuvent être récupérées sous la forme de fichiers *Demo File* `.demo` et fournissent l'ensemble des informations sur une partie, détaillées pour chaque round. Nous utiliserons un parser pour récolter les données utiles à la visualisation, qui produira un fichier `.csv` à partir de la *Demo File*. *Aucun imprévu de prévu ! Nous avons déjà nos données* :+1:
@@ -29,7 +33,7 @@ Nous utiliserons exclusivement les données des parties du membre Titouan KNOCKA
 - Rôles : 
     - Titouan KNOCKAERT : récolte et pré-traitement des données
     - Jianxiao ZHANG : data mining, développement D3
-    - Yuri : design, développement D3
+    - Yuri GARDINAZZI : design, développement D3
     - Gaspard GOUPY : suivi, documentation
 
 ## Esquisses
