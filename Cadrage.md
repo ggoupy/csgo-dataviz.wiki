@@ -8,15 +8,15 @@ L'objectif de ce projet est de visualiser les performances d'un joueur sur le je
 
 ## Public visé 
 - **Joueur** 
-    - Déterminer les points faibles et les points forts du joueur
-    - Comparer ses performances par rapport aux autres joueurs de la partie
-    - Identifier son poste le plus adapté en fonction de l'équipe
-    - Identifier ses armes les plus efficaces
+    - *Déterminer les points faibles et les points forts du joueur*
+    - *Comparer ses performances par rapport aux autres joueurs de la partie*
+    - *Identifier son poste le plus adapté en fonction de l'équipe*
+    - *Identifier ses armes les plus efficaces*
 - **Équipe**
-    - Déterminer les points faibles et les points forts de l'équipe
-    - Identifier les zones à travailler
-    - Adapter les positions des joueurs
-    - Adapter les stratégies d'équipe
+    - *Déterminer les points faibles et les points forts de l'équipe*
+    - *Identifier les zones à travailler*
+    - *Adapter les positions des joueurs*
+    - *Adapter les stratégies d'équipe*
   
 Ces tâches permettront de fournir les analyses nécessaires permettant de répondre aux besoins du projet : améliorer les performances en jeu, comparer son niveau de jeu par rapport aux autres joueurs, identifier les points à travailler tout au long de la partie.
 
