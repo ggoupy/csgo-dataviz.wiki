@@ -28,7 +28,7 @@ Nous utiliserons exclusivement les données des parties du membre Titouan KNOCKA
 - Sessions de travail : brunch avec les collègues tous les dimanches morning au Kafé Berlin
 - Rôles : 
     - Titouan KNOCKAERT : récolte et pré-traitement des données
-    - ZHANG Jianxiao : data mining, développement D3
+    - Jianxiao ZHANG : data mining, développement D3
     - Yuri : design, développement D3
     - Gaspard GOUPY : suivi, documentation
 
