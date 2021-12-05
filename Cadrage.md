@@ -37,6 +37,5 @@ Nous utiliserons exclusivement les données des parties réalisées par le membr
     - *Yuri GARDINAZZI* : design, développement D3
     - *Gaspard GOUPY* : suivi, documentation
 
-## Esquisses
-![Esquisse 1](https://github.com/ggoupy/csgo-dataviz/blob/main/data/sketch/esquisse1.jpg)
-![Esquisse 2](https://github.com/ggoupy/csgo-dataviz/blob/main/data/sketch/esquisse2.jpg)
+## Esquisse
+![Esquisse finale](https://github.com/ggoupy/csgo-dataviz/blob/main/data/sketch/esquisse_finale.jpg)
