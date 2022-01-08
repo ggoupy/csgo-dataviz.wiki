@@ -1,6 +1,6 @@
-# CSGO-DATAVIZ
+# CSGO-dataviz
 
-Bienvenue dans le wiki de CSGO-DATAVIZ !  
+Bienvenue dans le wiki de CSGO-dataviz !  
   
 ----
   
