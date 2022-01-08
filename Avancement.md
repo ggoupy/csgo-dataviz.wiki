@@ -1,7 +1,7 @@
 ## 16/11/2021
-- **Choix d'un thème :** Les jeux vidéos et le données personnelles
+- **Choix d'un thème :** Les jeux vidéos et les données personnelles
 - **Choix d'un jeu :** Counter-Strike : Global Offensive
-- Début du développement d'un parser en Go pour extraire les données utiles dans un fichier de partie CSGO (`.dem`). (Titouan KNOCKAERT)
+- Début du développement d'un parser en _Go_ pour extraire les données utiles dans un fichier de partie CSGO (`.dem`). (Titouan KNOCKAERT)
 
 ## 23/11/2021
 - **Proposition d'un sujet :** Analyse des performances d'un joueur sur le jeu Counter-Strike : Global Offensive.  
@@ -19,13 +19,13 @@
 
 ## 01/12/2021
 - Parser fonctionnel, extraction d'une première version de fichiers `.csv` 
-- Mise en place du Wiki pour le projet et d'un déploiement Github page
+- Mise en place du Wiki pour le projet et test de déploiement Github page
 - Début de la rédaction du document de cadrage
 - Réalisation de l'[esquisse](Esquisses) finale 
 <img src="https://github.com/ggoupy/csgo-dataviz/blob/main/data/sketch/esquisse2.jpg" alt="Esquisse_finale" width="400"/>
 
 ## 08/12/2021
-- Modifications sur le parser et extraction d'une deuxième version de fichiers `.csv` : 
+- Modifications du parser et extraction d'une deuxième version de fichiers `.csv` : 
     - `output.csv` : toutes les données relatives à chaque joueur pour chaque round de chaque partie
     - `outputRound.csv` : les données par team pour chaque round de chaque partie
     - `positionsAlt.csv` : les positions des joueurs lors d'interactions (dégâts reçus, infligés, etc.) pour chaque round de chaque partie
