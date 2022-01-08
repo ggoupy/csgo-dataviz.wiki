@@ -8,7 +8,7 @@ Bienvenue dans le wiki de CSGO-dataviz !
 ## Table des matières
 1. [Accueil](home)
 2. [Document de cadrage](Cadrage)
-3. [Cahier d\'avancement](Aavancement)
+3. [Cahier d\'avancement](Avancement)
 4. [Esquisses](Esquisses)
 
 
