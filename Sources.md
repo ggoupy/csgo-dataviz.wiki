@@ -1,0 +1,6 @@
+- [scope.gg](https://scope.gg/)
+- [leetify.com](https://leetify.com/)
+- [csgostats.gg](https://csgostats.gg/)
+- [d3.js](https://d3js.org/)
+- [d3 gallery](https://github.com/d3/d3/wiki/gallery)
+- [infovis](http://www.cs.ubc.ca/group/infovis/resources.shtml)
