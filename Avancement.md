@@ -46,3 +46,12 @@
 - Ajout d'une nouvelle visualisation : Accuracy chart
 - Architecture du site et déploiement Github pages
 - Réalisation du `README.md`, mise à jour du Wiki
+
+## Du 13/01/2021 au 19/01/2021
+- Modification dans le parser pour intégrer un identifiant d'équipe pour chaque joueur
+- Modification des titres des visualisations (Bar chart -> Game stats, Weapon chart -> Weapon accuracy, Accuracy chart -> Shoot Accuracy)
+- Pour Heatmap : ajout de l'étage supérieur et inférieur visibles en même temps
+- Pour Shoot accuracy : intégration de la body map dans la pie chart
+- Améliorations générales sur le site et optimisations
+- Production des documents de rendu
+- Finalisation du wiki
